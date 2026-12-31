@@ -1855,3 +1855,13 @@ a:active {
     letter-spacing: -1px;
 }
 
+.services-note .btn-primary {
+    flex-shrink: 0;
+    padding: 12px 24px;
+    border-radius: 30px;
+    background: #211b18;
+    color: #ffffff;
+    font-size: 13px;
+    text-decoration: none;
+}
+
