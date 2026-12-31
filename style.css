@@ -1901,10 +1901,6 @@ footer {
         font-size: clamp(55px, 16vw, 90px);
     }
 
-    .hero-image {
-        height: 500px;
-    }
-
     .collection,
     .why-us {
         padding: 80px 5%;
@@ -1912,10 +1908,6 @@ footer {
 
     .products {
         grid-template-columns: 1fr;
-    }
-
-    .product-image {
-        height: 500px;
     }
 
     .features {
@@ -1990,4 +1982,3 @@ a:active {
         max-width: 75%;
     }
 }
- }
