@@ -367,7 +367,6 @@ button {
 @media (max-width: 600px) {
     .hero {
         min-height: 0px;
-        height: 590;
         max-height: none;
         padding: 45px 6% 35px;
         align-items: flex-start;
