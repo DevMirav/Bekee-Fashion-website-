@@ -414,6 +414,7 @@ button {
     .hero-buttons {
         gap: 12px;
     }
+}
 
     .hero .primary-btn,
     .hero .secondary-btn {
