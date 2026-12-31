@@ -1836,22 +1836,31 @@ a:active {
     }
 }
 
+/* Small labels */
 .founder-content .eyebrow,
-.collection .section-heading p {
+.collection .eyebrow,
+.why-us .eyebrow,
+.custom-order .eyebrow {
     color: #987650;
-    font-family: Arial, sans-serif;
     font-size: 12px;
     font-weight: 400;
     letter-spacing: 4px;
-    text-transform: uppercase;
+    margin-bottom: 16px;
 }
 
+/* Label on the dark box */
+.custom-order .eyebrow {
+    color: #e1c29a;
+}
+
+/* Big headings */
 .founder-content h2,
-.collection .section-heading h2 {
-    font-family: Arial, sans-serif;
+.collection .section-heading h2,
+.why-us .section-heading h2 {
     color: #211b18;
     font-size: clamp(32px, 4.5vw, 52px);
     font-weight: 500;
+    line-height: 1.15;
     letter-spacing: -1px;
 }
 
